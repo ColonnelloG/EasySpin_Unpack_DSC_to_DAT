@@ -1,7 +1,7 @@
 % Specify the folder path
-folderPath = 'C:\ path to file';
+folderPath = 'E:\OH_samples\';
 
-files = dir(fullfile(folderPath, '*.DSC'));
+files = dir(fullfile(folderPath, '*.par'));
 
 for i = 1:length(files)
 
@@ -9,7 +9,7 @@ for i = 1:length(files)
 
     [x,y,p] = eprload(fileName);
 
-    data = horzcat(x,y);
+    data = horzcat(x',y');
 
     outfile = strcat(fileName(1:end-4),'.DAT'); 
 
